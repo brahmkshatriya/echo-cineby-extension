@@ -1,6 +1,6 @@
 # Echo Cineby Extension
 
-We got movies and tv series on echo before GTA IV.
+We got movies and tv series on echo before GTA VI.
 
 Uses webpack to decrypt the server response.
 
